@@ -1,0 +1,9 @@
+[package]
+name = "dm4"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Дискретная математика. Домашняя работа № 4"
+publish = false
+
+[dependencies]
